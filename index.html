@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sofia Holm — Game &amp; Software Developer</title>
+<meta name="description" content="Sofia Holm’s game programming portfolio. Gameplay systems, a Starbound integration, a custom engine and mobile software from Borås, Sweden.">
+<link rel="icon" href="star.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to projects</a>
+<header><nav class="wrap" aria-label="Main"><a class="brand" href="#top"><img src="star.svg" alt="" width="31" height="31">Sofia Holm</a><a href="#work">Projects</a><a href="#about">About</a><a href="Sofia-Holm-CV.pdf">CV ↗</a></nav></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="label">Game &amp; software developer</p>
+<h1>Sofia Holm<span>.</span></h1>
+<p class="intro">I’m a programmer based in Borås, Sweden. I work on gameplay systems, shaders and game engines.</p>
+<div class="actions"><a class="button" href="#work">Explore projects ↓</a><a href="https://github.com/stenarvid">GitHub ↗</a></div>
+</div></section>
+<section class="wrap projects" id="work">
+<div class="bar"><h2>Selected projects</h2><div class="filter" hidden aria-label="Filter projects" role="group"><button aria-pressed="true" data-filter="all">All</button><button aria-pressed="false" data-filter="games">Games</button><button aria-pressed="false" data-filter="software">Software</button></div></div>
+<div class="grid">
+<article data-group="games" class="feature">
+<div class="banner"><img src="starbound.png" alt="Starbound"><span aria-hidden="true">×</span><img src="archipelago.png" alt="Archipelago"></div>
+<div><p class="label">Personal project · Lua / Python</p><h3>Starbound Archipelago</h3>
+<p>Complete a goal in Starbound and a player in another game can get the reward. I’m building the connection between Starbound and the Archipelago multiplayer network.</p>
+<details><summary>How it works</summary><p>The Python client sends completed goals to Archipelago and writes incoming rewards to a local mailbox. Lua scripts read the mailbox and grant items in Starbound. The in-game tracker shows completed goals and who received each reward.</p><p>One test checks that a spacesuit piece counts toward a goal whether it’s equipped or in the player’s inventory.</p></details>
+<div class="links"><a href="https://github.com/stenarvid/Starbound-AP-mod-Vanilla">Lua mod ↗</a><a href="https://github.com/stenarvid/Starbound-AP-client">Python client ↗</a></div></div>
+</article>
+<article data-group="games">
+<div class="cover dark"><img src="scour-the-dark.png" alt="Scour The Dark game cover" width="315" height="250"></div>
+<div><p class="label">Student team · Unreal Engine</p><h3>Scour The Dark</h3>
+<p>Two players, an abandoned office and a nest of creatures. As one of four programmers on this nine-week project, I worked on enemy spawning, shaders, bug fixes and game feel.</p>
+<div class="links"><a href="https://emblad.itch.io/scour-the-dark">Game on itch.io ↗</a><a href="https://www.youtube.com/watch?v=a5QXCMBxYxQ">Gameplay trailer ↗</a></div></div>
+</article>
+<article data-group="games">
+<div class="cover books"><img src="no-book-forgotten.png" alt="No Book Forgotten game cover" width="315" height="250"></div>
+<div><p class="label">Student team · Gameplay &amp; UI</p><h3>No Book Forgotten</h3>
+<p>In this top-down stealth game, a librarian sneaks into a house to reclaim overdue books. I worked on enemy detection, sound, the book interface and hazards that make enemies notice you sooner.</p>
+<div class="links"><a href="https://emblad.itch.io/nobookforgotten">Game on itch.io ↗</a></div></div>
+</article>
+<article data-group="software">
+<div class="engine art" aria-hidden="true"><svg viewBox="0 0 320 160"><defs><pattern id="grid" width="32" height="16" patternUnits="userSpaceOnUse"><path d="M0 0L32 16M0 16L32 0" fill="none" stroke="#6470ce" stroke-width=".45"/></pattern></defs><path fill="url(#grid)" d="M0 0H320V160H0Z"/><g stroke="#c3d6ff" stroke-width="1.5" stroke-linejoin="round"><path fill="#5854bc" d="M108 51L160 25 212 51 160 77Z"/><path fill="#393a97" d="M108 51V108L160 134V77Z"/><path fill="#252263" d="M160 77V134L212 108V51Z"/><path fill="none" d="M108 108L160 82 212 108M160 25V82" stroke-dasharray="3 4"/></g></svg></div>
+<div><p class="label">Graduation project · C++ / C# / WPF</p><h3>Custom game engine</h3><p>I’m building an engine with a C++ core and a C# interface in WPF. My goal is to support both 2D and 3D games with OpenGL shaders.</p><p class="status">In development</p></div></article>
+<article data-group="software">
+<div class="camp art" aria-hidden="true"><svg viewBox="0 0 320 160"><path fill="#377365" d="M0 108L80 34 134 88 209 18 320 108V160H0Z"/><circle cx="115" cy="39" r="18" fill="#ffdc96"/><path fill="#19433f" d="M0 68L128 125 255 40 320 86V160H0Z"/><path fill="#0c302f" d="M0 113H320V160H0Z M38 134L67 45 96 134ZM235 133L259 58 283 133Z"/><path fill="#ffac69" d="M92 127L129 65H192L231 127Z"/><path fill="#dd6a42" d="M92 127L129 65 169 127Z"/><path fill="#421f32" d="M109 127L129 92 149 127Z"/></svg></div>
+<div><p class="label">Coursework · React Native / TypeScript</p><h3>Uteliv</h3><p>A camping app for packing lists, trip reminders and photo journals. It saves data locally with SQLite and fetches weather for a selected map pin. I used substantial AI assistance for implementation and testing.</p>
+<div class="links"><a href="https://github.com/stenarvid/Sofias-Camping-App">Source on GitHub ↗</a></div></div></article>
+</div>
+<p class="note">The engine and Uteliv covers are illustrations. <a href="https://github.com/ArchipelagoMW/Archipelago/blob/main/data/icon.png">Archipelago logo</a> by Krista Corkos and Christopher Wilson.</p>
+</section>
+<section class="wrap about" id="about">
+<img src="sofia.png" width="720" height="1103" alt="Sofia Holm" loading="lazy">
+<div><p class="label">Borås, Sweden</p><h2>About me</h2><p>I studied game development at PlaygroundSquad in Falun, where I programmed in C++ in our school’s own engine and worked with Unity and Unreal Engine. I especially enjoy working with artists and designers to get the feel of a game right.</p>
+<p>I’m studying software development at Yrkeshögskolan Borås and expect to graduate in July 2027. At Mebyou E-srv, my internship focuses on bug fixes and new features on a live site.</p>
+<p>I’m looking for junior game and software development opportunities.</p><div class="links"><a href="https://www.linkedin.com/in/sofia-holm/">LinkedIn ↗</a><a href="https://github.com/stenarvid">GitHub ↗</a><a href="Sofia-Holm-CV.pdf" download>Download CV ↓</a></div></div></section>
+</main><footer class="wrap">Sofia Holm <a href="#top">Back to top ↑</a></footer>
+<script>
+const filters=document.querySelector('.filter');
+filters.hidden=false;
+for(const btn of filters.children)btn.onclick=()=>{
+ for(const b of filters.children)b.setAttribute('aria-pressed',String(b===btn));
+ for(const item of document.querySelectorAll('article'))item.hidden=btn.dataset.filter!=='all'&&item.dataset.group!==btn.dataset.filter;
+}
+</script>
+</body></html>
+
